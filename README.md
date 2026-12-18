@@ -17,7 +17,7 @@ Weather, simplified.
 
 Clime is a minimal, responsive weather application designed to make accessing weather information simple, intuitive, and visually engaging.
 
-Built with React and Vite, Clime integrates external weather APIs to provide current weather conditions and forecasts through a clean, user-focused interface.
+Built with React and Vite, Clime integrates the Open-Meteo API to provide current weather conditions and forecasts through a clean, user-focused interface.
 
 ## ◈ Preview
 
@@ -40,7 +40,7 @@ Built with React and Vite, Clime integrates external weather APIs to provide cur
 | JavaScript | Application logic and data processing |
 | CSS | Styling and responsive layouts |
 | Vite | Development and build tooling |
-| REST APIs | Weather and location data |
+| [Open-Meteo API](https://open-meteo.com/) | Weather and forecast data |
 | Vercel | Application deployment |
 
 ## ↳ Getting Started
@@ -76,6 +76,10 @@ Through the development of Clime, I strengthened my understanding of:
 - Loading states and error handling
 - Responsive web design
 - Application deployment with Vercel
+
+## ◎ Acknowledgments
+
+Weather data provided by [Open-Meteo](https://open-meteo.com/).
 
 ## ↗ Author
 
