@@ -66,7 +66,7 @@ npm run dev
 
 Open the local URL provided in your terminal.
 
-## ✳ What I Learned
+## ✎ What I Learned
 
 Through the development of Clime, I strengthened my understanding of:
 
