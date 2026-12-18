@@ -1,13 +1,13 @@
 
 <div align="center">
 
-# clime.
+# Clime.
 
 Weather, simplified.
 
 [![Tech Stack](https://skillicons.dev/icons?i=react,js,vite,css)](https://skillicons.dev)
 
-[Live Demo](https://clime-forecast.vercel.app)
+[Website Link](https://clime-forecast.vercel.app)
 
 </div>
 
