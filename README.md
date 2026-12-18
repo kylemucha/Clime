@@ -7,7 +7,7 @@ Weather, simplified.
 
 [![Tech Stack](https://skillicons.dev/icons?i=react,js,vite,css)](https://skillicons.dev)
 
-[Website Link](https://clime-forecast.vercel.app)
+[Live Demo](https://clime-forecast.vercel.app)
 
 </div>
 
