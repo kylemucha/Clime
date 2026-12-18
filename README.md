@@ -3,7 +3,7 @@
 
 # Clime.
 
-Weather, simplified.
+Weather without the noise.
 
 [![Tech Stack](https://skillicons.dev/icons?i=react,js,html,css,vite,figma)](https://skillicons.dev)
 
